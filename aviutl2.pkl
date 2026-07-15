@@ -1,0 +1,29 @@
+// 設定ファイルについては https://github.com/sevenc-nanashi/aviutl2-cli を参照してください。
+amends "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-cli/refs/tags/0.10.2/src/AviUtl2CliConfig.pkl"
+
+project {
+  id = "sevenc-nanashi.void-auf2"
+  name = "void.auf2"
+  version = "0.1.0"
+}
+
+development {
+  aviutl2_version = "latest"
+  catalog_dependencies = List("VRAMWIZ.AudioFilter")
+}
+
+artifacts {
+  ["void-auf2"] {
+    destination = "Plugin/void.auf2"
+    profiles {
+      ["debug"] {
+        build = "cargo build"
+        source = "target/debug/void_auf2.dll"
+      }
+      ["release"] {
+        build = "cargo build --release"
+        source = "target/release/void_auf2.dll"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+[package]
+name = "void-auf2"
+version = "0.0.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+name = "void_auf2"
+
+[dependencies]
+aviutl2 = "0.39.0"
