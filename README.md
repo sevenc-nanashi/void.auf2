@@ -2,8 +2,8 @@
 
 [![AviUtl2 Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Faviutl2-catalog-badge.sevenc7c.workers.dev%2Fapi%2Fbadge%2Fsevenc-nanashi.void-auf2)](https://aviutl2-catalog-badge.sevenc7c.workers.dev/package/sevenc-nanashi.void-auf2)
 
-可能な限り影響の少ない画像・音声を出力するAviUtl2のカスタムオブジェクト。
-例えばエコーなどの音声が終わったあとも残るようなエフェクトを使いたいが音声ファイルの長さが足りないときに使います。
+可能な限り影響の少ない画像・音声を出力するAviUtl2のカスタムオブジェクト。  
+例えばエコーなどの音声が終わったあとも残るようなエフェクトを使いたいが音声ファイルの長さが足りないときに使います。  
 （グループ制御にエフェクトをかけて、音声ファイルの右側にvoid.auf2を置くと、音声が終わったあともエフェクトが残るようになります）
 
 ## インストール
