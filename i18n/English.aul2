@@ -1,0 +1,14 @@
+[Language]
+Information=void.auf2 (English) / https://github.com/sevenc-nanashi/void.auf2
+
+[void.auf2]
+幅=Width
+高さ=Height
+最低限の音声を流す=Output minimal sound
+
+[Tips.void.auf2]
+effect.name=Custom object that outputs images and audio with minimal impact.
+幅=Specifies the width of the transparent image.
+高さ=Specifies the height of the transparent image.
+最低限の音声を流す=Whether to output a very small sound instead of silence.\nUse this when you don't want to output sound, but other plugins don't work properly with complete silence.
+

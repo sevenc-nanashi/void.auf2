@@ -26,4 +26,21 @@ artifacts {
       }
     }
   }
+  ["Default-void-auf2-aul2"] {
+    destination = "Language/Default.void-auf2.aul2"
+    source = "i18n/Default.aul2"
+  }
+  ["English-void-auf2-aul2"] {
+    destination = "Language/English.void-auf2.aul2"
+    source = "i18n/English.aul2"
+  }
+}
+
+catalog {
+  id = "sevenc-nanashi.void-auf2"
+  download_repo {
+    owner = "sevenc-nanashi"
+    repo = "void.auf2"
+  }
+  license_path = "./LICENSE"
 }

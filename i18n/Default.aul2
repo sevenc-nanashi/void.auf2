@@ -1,0 +1,9 @@
+[Language]
+Information=void.auf2 (Japanese, Tips) / https://github.com/sevenc-nanashi/void.auf2
+
+[Tips.void.auf2]
+effect.name=可能な限り影響の少ない画像・音声を出力するカスタムオブジェクト。
+幅=透明画像の幅を指定します。
+高さ=透明画像の高さを指定します。
+最低限の音声を流す=無音の代わりに非常に小さい音を流すかどうかを指定します。\n音を流したくないが完全な無音だと他のプラグインがうまく動作しない、というときに使用します。
+
