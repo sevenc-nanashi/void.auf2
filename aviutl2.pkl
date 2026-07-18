@@ -12,6 +12,11 @@ development {
   catalog_dependencies = List("VRAMWIZ.AudioFilter")
 }
 
+release {
+  prebuild = "cargo about generate -o release/package.txt about.hbs"
+  package_template = "release/package.txt"
+}
+
 artifacts {
   ["void-auf2"] {
     destination = "Plugin/void.auf2"
