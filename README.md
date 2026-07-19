@@ -1,6 +1,6 @@
 # void.auf2
 
-[![AviUtl2 Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Faviutl2-catalog-badge.sevenc7c.workers.dev%2Fapi%2Fbadge%2Fsevenc-nanashi.void-auf2)](https://aviutl2-catalog-badge.sevenc7c.workers.dev/package/sevenc-nanashi.void-auf2)
+[![AviUtl2 Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Faviutl2-catalog-badge.sevenc7c.workers.dev%2Fapi%2Fbadge%2Fsevenc-nanashi.void-auf2)](https://aviutl2-catalog-badge.sevenc7c.workers.dev/package/sevenc-nanashi.void-auf2) [![sm46559148](https://niconi-commons-badge.sevenc7c.workers.dev/badge/sm46559148)](https://commons.nicovideo.jp/works/sm46559148)
 
 可能な限り影響の少ない画像・音声を出力するAviUtl2のカスタムオブジェクト。  
 例えばエコーなどの音声が終わったあとも残るようなエフェクトを使いたいが音声ファイルの長さが足りないときに使います。  
